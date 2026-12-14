@@ -5,6 +5,8 @@
 #include "tools/json.hpp"
 
 namespace check {
-    void print(const nlohmann::json& text) {
+    /// @brief 将 JSON 值以缩进格式写入标准输出。
+    inline void print(const json& value) {
+        std::cout << value.dump(2) << '\n';
     }
 } // namespace check
